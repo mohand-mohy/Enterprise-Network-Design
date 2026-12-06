@@ -5,6 +5,10 @@
 
 This project is an enterprise network design created using Cisco Packet Tracer.
 
+## 🌐 Network Topology
+
+![Network Topology](enterprise_network_topology.png)
+
 It demonstrates practical networking concepts and network infrastructure configuration.
 
 ## 🛠️ Technologies & Concepts
